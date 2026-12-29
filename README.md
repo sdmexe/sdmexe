@@ -1,3 +1,5 @@
+<img width="2172" height="206" alt="github-banner-cream" src="https://github.com/user-attachments/assets/56a78f21-350c-49ba-8f3e-d1a36d759e2b" />
+
 # Sadeem Alzahrani
 
 I am a senior cybersecurity student at Taibah University with an interest in understanding security challenges and how to protect systems.
